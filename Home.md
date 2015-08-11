@@ -1,3 +1,15 @@
+# Current Strategy:
+This is just for documentation purposes. It's not a very smart strategy, nor is it simple or maintainable. More like "historically grown".
+
+* When a large cell is too close, run away
+  * calculate all the directions that are a bad idea to choose (e.g. because there's an enemy, a virus, or a wall)
+  * merge the intervals, clean up, invert them so we have all the directions that are a good idea
+  * choose the mid of the larges interval we can flee to
+* Otherwise, if there's food: chase food
+  * TODO: avoid viruses
+* Otherwise: jerk around randomly (TODO: that's a really stupid idea m))
+
+
 # Strategy ideas:
 
 ## "Feasibility" map
