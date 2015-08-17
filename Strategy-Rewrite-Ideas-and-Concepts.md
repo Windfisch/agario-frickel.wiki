@@ -21,3 +21,8 @@ Goals could be:
 * Movement along a specific vector
 
 ### 2. Pathfinding
+Based on some sort of heatmap implementation. The visible area is rasterized and weighted and a graph is built with that data. Then a pathfinding algorithm (possibly some variation of A* or Dijkstra) looks for the optimal path to traverse the graph and reach the destination.
+
+The rasterization resolution could be either a set value or dynamic. Possible optimizations could be to only rasterize necessary areas of the visible area.
+
+The center points of the rasterization cells could be set based on local points of interest (i.e. food) to optimize food intake.
